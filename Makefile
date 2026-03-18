@@ -15,16 +15,16 @@ install:
 	npx playwright install --with-deps chromium
 
 test:
-	ENVIRONMENT=development npx playwright test --project="Cases API"
+	ENVIRONMENT=development npx playwright test --project="API"
 
 test-headed:
-	ENVIRONMENT=development npx playwright test --project="Cases API" --headed
+	ENVIRONMENT=development npx playwright test --project="API" --headed
 
 test-debug:
-	ENVIRONMENT=development npx playwright test --project="Cases API" --debug
+	ENVIRONMENT=development npx playwright test --project="API" --debug
 
 test-ci:
-	CI=true ENVIRONMENT=development npx playwright test --project="Cases API"
+	CI=true ENVIRONMENT=development npx playwright test --project="API"
 
 # ── Reporting ────────────────────────────────────────────────────────────────
 
